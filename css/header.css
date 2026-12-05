@@ -1,0 +1,146 @@
+header {
+    position: relative;
+    width: 100%;
+    min-height: 88vh;
+    padding: 8rem 4rem 3.5rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    color: var(--texto-header);
+    background:
+        radial-gradient(circle at 88% 22%, rgba(255, 137, 2, 0.16), transparent 42%),
+        radial-gradient(circle at 15% 85%, rgba(63, 68, 196, 0.28), transparent 48%),
+        linear-gradient(135deg, var(--principal-oscuro) 0%, var(--principal) 55%, var(--principal-claro) 100%);
+    border-bottom: 1px solid rgba(24, 25, 102, 0.12);
+    box-shadow: var(--sombra-suave);
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    top: 18%;
+    right: -6rem;
+    width: 26rem;
+    height: 26rem;
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 137, 2, 0.03));
+    transform: rotate(18deg);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.header {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto 0;
+    padding-top: 2.5rem;
+}
+
+.header h1 {
+    position: relative;
+    color: var(--texto-header);
+    font-size: clamp(2.6rem, 5vw, 4.75rem);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+    max-width: 56%;
+    padding-top: 1.15rem;
+}
+
+.header h1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 68px;
+    height: 4px;
+    border-radius: 999px;
+    background-color: var(--texto-secundario);
+}
+
+.header h3 {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 48%;
+    margin-top: 1.25rem;
+}
+
+@media (max-width: 1024px) {
+    header {
+        padding: 7.5rem 2.25rem 3.5rem;
+    }
+
+    .header h1 {
+        max-width: 72%;
+    }
+
+    .header h3 {
+        max-width: 65%;
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        min-height: 78vh;
+        padding: 7rem 1.25rem 3rem;
+        justify-content: center;
+    }
+
+    header::after {
+        width: 16rem;
+        height: 16rem;
+        right: -5rem;
+        top: 14%;
+    }
+
+    .header {
+        margin-top: 0;
+        padding-top: 0;
+    }
+
+    .header h1,
+    .header h3 {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 540px) {
+    header {
+        min-height: auto;
+        padding: 6.5rem 1rem 2.5rem;
+    }
+
+    .header h1 {
+        font-size: 2.15rem;
+        line-height: 1.12;
+        padding-top: 0.95rem;
+    }
+
+    .header h1::before {
+        width: 48px;
+        height: 3px;
+    }
+
+    .header h3 {
+        font-size: 1rem;
+        margin-top: 1rem;
+    }
+}
