@@ -125,8 +125,7 @@ header::after {
 @media (max-width: 540px) {
     header {
         min-height: auto;
-        padding: 6.5rem 1rem 2.5rem;
-        text-align: center;
+        padding: 15rem 1rem 6rem 1rem;
     }
 
     .header h1 {
